@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "author": "Emmanuel Mukira",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 19.2, "left": -33.56, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": 19.5, "left": 205.8, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:3V3", "dht1:VCC", "green", [ "h-47.85", "v201.6", "h297.6" ] ],
+    [ "esp:15", "dht1:SDA", "green", [ "v0", "h163.2" ] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v105.6", "h-297.6", "v-67.2" ] ]
+  ],
+  "dependencies": {}
+}
